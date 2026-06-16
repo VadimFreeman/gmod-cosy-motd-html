@@ -123,11 +123,11 @@
       <div class="btnrow">
         <a class="btn btn-primary" href="steam://connect/">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          Join via Steam
+          Join via Steam (broken btw, wouldnt be fixed, but why the heck you need that?)
         </a>
         <button class="btn btn-tonal" id="copyIp" type="button">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
-          <span id="copyLbl">Copy IP</span>
+          <span id="copyLbl">paste dis to console (requires le network in radmin vpn)</span>
         </button>
         <a class="btn btn-link" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3730123254" target="_blank" rel="noreferrer">Workshop collection ↗</a>
       </div>
@@ -209,7 +209,7 @@ function render() {
 $("#q").addEventListener("input", (e) => { query = e.target.value; showAll = false; render(); });
 $("#showAll").addEventListener("click", () => { showAll = true; render(); });
 $("#copyIp").addEventListener("click", async () => {
-  try { await navigator.clipboard.writeText("connect server.ip:27015"); $("#copyLbl").textContent = "Copied!"; setTimeout(() => $("#copyLbl").textContent = "Copy IP", 1500); } catch {}
+  try { await navigator.clipboard.writeText("connect 26.128.101.56:27015"); $("#copyLbl").textContent = "Copied!"; setTimeout(() => $("#copyLbl").textContent = "Copy IP", 1500); } catch {}
 });
 
 render();
